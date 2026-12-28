@@ -1,4 +1,4 @@
-# Unborrow Guard Research
+# Unborrow Guard Research: Settlement, Compatibility and Recovery
 
 Blend V2.1 on Stellar Testnet, 28 December 2026
 
