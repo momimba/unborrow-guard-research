@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="720" viewBox="0 0 340 480" role="img" aria-labelledby="name detail" lang="en">
+  <title id="name">Testnet evidence by Guard generation</title>
+  <desc id="detail">Out of 103 selected Stellar Testnet transactions, 39 produced V2.1 receipts. Four of the ten repeat transactions added to the 35 prior receipts. Historical accounted for 18 settlements and 16 cancellations. Active accounted for three settlements and two cancellations.</desc>
+  <style>
+    svg { max-width: 100%; height: auto; }
+    text { font-family: "Overused Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .bold { font-weight: 650; }
+    .label { font-family: "LT Superior Mono", ui-monospace, Menlo, Consolas, monospace; font-weight: 600; }
+    path { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect width="340" height="480" rx="16" fill="#111b2b"/>
+  <path d="M18 18 L23.69 18 L23.69 33.248 L32.186 33.248 L27.71 38.862 L20.352 38.862 L18.91 38.331 L18 36.814 Z" fill="#91bcff"/>
+  <path d="M34.31 18 L40 18 L40 36.738 L39.09 38.331 L37.724 38.862 L31.124 38.862 L34.31 34.841 Z" fill="#91bcff"/>
+  <text x="51" y="37" text-anchor="start" class="bold" font-size="22.5" fill="#eef5ff" letter-spacing="-0.383">Testnet evidence</text>
+  <path d="M18 56 L322 56" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="16" y="111" text-anchor="start" class="bold" font-size="47" fill="#91bcff" letter-spacing="-0.799">103</text>
+  <text x="122" y="89" text-anchor="start" class="bold" font-size="18.7" fill="#eef5ff" letter-spacing="-0.318">selected transactions</text>
+  <text x="122" y="114" text-anchor="start" class="regular" font-size="17.1" fill="#b3c5dc" letter-spacing="-0.12">93 earlier transactions</text>
+  <text x="122" y="136" text-anchor="start" class="regular" font-size="17.1" fill="#b3c5dc" letter-spacing="-0.12">10 in the repeat</text>
+  <rect x="16" y="156" width="308" height="63" rx="9" fill="#19263a" stroke="#465d7a" stroke-width="1"/>
+  <circle cx="32" cy="183" r="3.06" fill="#63deb2"/>
+  <circle cx="40.9" cy="183" r="3.06" fill="#63deb2"/>
+  <circle cx="49.8" cy="183" r="3.06" fill="#63deb2"/>
+  <circle cx="58.7" cy="183" r="3.06" fill="#63deb2"/>
+  <circle cx="67.6" cy="183" r="3.06" fill="#465d7a"/>
+  <circle cx="32" cy="192.4" r="3.06" fill="#465d7a"/>
+  <circle cx="40.9" cy="192.4" r="3.06" fill="#465d7a"/>
+  <circle cx="49.8" cy="192.4" r="3.06" fill="#465d7a"/>
+  <circle cx="58.7" cy="192.4" r="3.06" fill="#465d7a"/>
+  <circle cx="67.6" cy="192.4" r="3.06" fill="#465d7a"/>
+  <text x="89" y="182" text-anchor="start" class="bold" font-size="17.7" fill="#eef5ff" letter-spacing="-0.301">4 of the 10 repeat</text>
+  <text x="89" y="204" text-anchor="start" class="bold" font-size="17.7" fill="#eef5ff" letter-spacing="-0.301">transactions had receipts.</text>
+  <text x="16" y="277" text-anchor="start" class="bold" font-size="47" fill="#63deb2" letter-spacing="-0.799">39</text>
+  <text x="122" y="259" text-anchor="start" class="bold" font-size="20" fill="#eef5ff" letter-spacing="-0.34">V2.1 receipts</text>
+  <text x="122" y="283" text-anchor="start" class="regular" font-size="17.1" fill="#b3c5dc" letter-spacing="-0.12">35 prior and 4 new</text>
+  <path d="M18 306 L322 306" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="17" y="338" text-anchor="start" class="bold" font-size="16.3" fill="#91bcff" letter-spacing="-0.277">Guard</text>
+  <text x="174" y="338" text-anchor="end" class="bold" font-size="16.3" fill="#91bcff" letter-spacing="-0.277">Settled</text>
+  <text x="268" y="338" text-anchor="end" class="bold" font-size="16.3" fill="#91bcff" letter-spacing="-0.277">Cancelled</text>
+  <text x="321" y="338" text-anchor="end" class="bold" font-size="16.3" fill="#91bcff" letter-spacing="-0.277">Total</text>
+  <path d="M18 388 L322 388" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="17" y="376" text-anchor="start" class="bold" font-size="17.3" fill="#eef5ff" letter-spacing="-0.294">Historical</text>
+  <text x="174" y="376" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">18</text>
+  <text x="268" y="376" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">16</text>
+  <text x="321" y="376" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">34</text>
+  <path d="M18 426 L322 426" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="17" y="414" text-anchor="start" class="bold" font-size="17.3" fill="#eef5ff" letter-spacing="-0.294">Active</text>
+  <text x="174" y="414" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">3</text>
+  <text x="268" y="414" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">2</text>
+  <text x="321" y="414" text-anchor="end" class="label" font-size="17.3" fill="#eef5ff" letter-spacing="0">5</text>
+  <text x="17" y="452" text-anchor="start" class="bold" font-size="17.3" fill="#63deb2" letter-spacing="-0.294">Total</text>
+  <text x="174" y="452" text-anchor="end" class="label" font-size="17.3" fill="#63deb2" letter-spacing="0">21</text>
+  <text x="268" y="452" text-anchor="end" class="label" font-size="17.3" fill="#63deb2" letter-spacing="0">18</text>
+  <text x="321" y="452" text-anchor="end" class="label" font-size="17.3" fill="#63deb2" letter-spacing="0">39</text>
+</svg>

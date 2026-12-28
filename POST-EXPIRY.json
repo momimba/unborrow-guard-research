@@ -1,0 +1,56 @@
+{
+  "study": "REPEAT-01",
+  "network": "Stellar Testnet",
+  "protocol": 30,
+  "observed_utc": "2026-12-28T15:23:36Z",
+  "last_eligible_ledger": 6489513,
+  "ledger": 6489551,
+  "ledger_hash": "561b597fe1224e4ab4ceaca6b18dc1a44d07e509a104d8fad3aa0a62cc119e44",
+  "range": {
+    "start": 6488822,
+    "prior_end": 6489396,
+    "added": 155,
+    "total": 730,
+    "accounts": 4,
+    "instances": 4,
+    "expected_transactions": 10,
+    "unexpected_transactions": 0
+  },
+  "pool": "CD4W6APRWMJP4RT5IJUWVVD6D72MYOW5OZHNZ3AIGJMZLU2X4HV7FFJW",
+  "status": 0,
+  "reserve_order": [
+    "XLM",
+    "wETH",
+    "wBTC",
+    "USDC"
+  ],
+  "enabled_indices": [
+    0,
+    3
+  ],
+  "reserve_cash_units": [
+    0,
+    0,
+    0,
+    4
+  ],
+  "remaining_shares": {
+    "debt": 0,
+    "collateral": 0,
+    "supplier": 0
+  },
+  "usdc_units": {
+    "conversion": 2,
+    "supply_rounding": 2,
+    "backstop": 0,
+    "unexplained": 0
+  },
+  "terminal_entries": {
+    "settled": 2,
+    "cancelled": 2
+  },
+  "expired_without_entry": 1,
+  "unchanged_balances_and_sequences": true,
+  "repeat_fee_stroops": 2821749,
+  "repeat_bid_stroops": 3378148
+}

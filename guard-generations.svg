@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="756" viewBox="0 0 340 504" role="img" aria-labelledby="name detail" lang="en">
+  <title id="name">Guard generations and application rollback</title>
+  <desc id="detail">The application issued quotes through Historical v1, then through the Active v3 research candidate. After rollback it issued no quotes. Both contracts stayed deployed, and both receipt readers still worked after restart.</desc>
+  <style>
+    svg { max-width: 100%; height: auto; }
+    text { font-family: "Overused Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .bold { font-weight: 650; }
+    .label { font-family: "LT Superior Mono", ui-monospace, Menlo, Consolas, monospace; font-weight: 600; }
+    path { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect width="340" height="504" rx="16" fill="#111b2b"/>
+  <path d="M18 18 L23.69 18 L23.69 33.248 L32.186 33.248 L27.71 38.862 L20.352 38.862 L18.91 38.331 L18 36.814 Z" fill="#91bcff"/>
+  <path d="M34.31 18 L40 18 L40 36.738 L39.09 38.331 L37.724 38.862 L31.124 38.862 L34.31 34.841 Z" fill="#91bcff"/>
+  <text x="51" y="37" text-anchor="start" class="bold" font-size="22.5" fill="#eef5ff" letter-spacing="-0.383">Guard generations</text>
+  <path d="M18 56 L322 56" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="18" y="87" text-anchor="start" class="label" font-size="16.2" fill="#91bcff" letter-spacing="0.11">QUOTE ISSUANCE IN THE APP</text>
+  <rect x="18" y="110" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="110" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="39.52" y="110" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="18" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="23.38" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="26.07" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="31.45" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="34.14" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="39.52" y="112.69" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="18" y="115.38" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="115.38" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="115.38" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="39.52" y="115.38" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="18" y="118.07" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="118.07" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="118.07" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="118.07" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="39.52" y="118.07" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="18" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="26.07" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="31.45" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="39.52" y="120.76" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="123.45" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="123.45" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="123.45" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="20.69" y="126.14" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="23.38" y="126.14" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="34.14" y="126.14" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="36.83" y="126.14" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="23.38" y="128.83" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="26.07" y="128.83" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="31.45" y="128.83" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="34.14" y="128.83" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="26.07" y="131.52" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="131.52" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="31.45" y="131.52" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <rect x="28.76" y="134.21" width="2.044" height="2.044" rx="0" fill="#91bcff"/>
+  <path d="M30 148 L30 208" fill="none" stroke="#91bcff" stroke-width="1.95"/>
+  <path d="M34.27 201.9 L30 208 L25.73 201.9" fill="none" stroke="#91bcff" stroke-width="1.95"/>
+  <path d="M59 213 L322 213" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="59" y="129" text-anchor="start" class="bold" font-size="22.7" fill="#91bcff" letter-spacing="-0.386">Historical</text>
+  <text x="59" y="154" text-anchor="start" class="label" font-size="16.2" fill="#b3c5dc" letter-spacing="0.11">blend-v21-close-v1</text>
+  <text x="59" y="180" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">The first loan settled. The app</text>
+  <text x="59" y="201" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">then retired this issuer.</text>
+  <rect x="28.26" y="223" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="24.84" y="226.42" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="28.26" y="226.42" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="31.68" y="226.42" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="21.42" y="229.84" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="24.84" y="229.84" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="31.68" y="229.84" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="35.1" y="229.84" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="18" y="233.26" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="21.42" y="233.26" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="28.26" y="233.26" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="35.1" y="233.26" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="38.52" y="233.26" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="21.42" y="236.68" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="24.84" y="236.68" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="31.68" y="236.68" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="35.1" y="236.68" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="24.84" y="240.1" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="28.26" y="240.1" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="31.68" y="240.1" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <rect x="28.26" y="243.52" width="2.599" height="2.599" rx="0" fill="#91bcff"/>
+  <path d="M30 261 L30 321" fill="none" stroke="#91bcff" stroke-width="1.95"/>
+  <path d="M34.27 314.9 L30 321 L25.73 314.9" fill="none" stroke="#91bcff" stroke-width="1.95"/>
+  <path d="M59 326 L322 326" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <text x="59" y="242" text-anchor="start" class="bold" font-size="22.7" fill="#91bcff" letter-spacing="-0.386">Active {0,1}</text>
+  <text x="59" y="267" text-anchor="start" class="label" font-size="16.2" fill="#b3c5dc" letter-spacing="0.11">blend-v21-close-v3</text>
+  <text x="59" y="293" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">The research candidate closed</text>
+  <text x="59" y="314" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">the second loan after recovery.</text>
+  <rect x="24.84" y="336" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="28.26" y="336" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="31.68" y="336" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="339.42" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="339.42" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="342.84" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="342.84" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="18" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="24.84" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="28.26" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="31.68" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="38.52" y="346.26" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="18" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="24.84" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="31.68" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="38.52" y="349.68" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="18" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="24.84" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="31.68" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="38.52" y="353.1" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="18" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="21.42" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="24.84" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="28.26" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="31.68" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="35.1" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <rect x="38.52" y="356.52" width="2.599" height="2.599" rx="0" fill="#63deb2"/>
+  <text x="59" y="355" text-anchor="start" class="bold" font-size="22.7" fill="#63deb2" letter-spacing="-0.386">Read-only</text>
+  <text x="59" y="380" text-anchor="start" class="label" font-size="16.2" fill="#b3c5dc" letter-spacing="0.11">AFTER ROLLBACK</text>
+  <text x="59" y="406" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">Both receipt readers worked.</text>
+  <text x="59" y="427" text-anchor="start" class="regular" font-size="17.1" fill="#eef5ff" letter-spacing="-0.12">No new quotes after restart.</text>
+  <path d="M18 447 L322 447" fill="none" stroke="#465d7a" stroke-width="1.52" stroke-dasharray="0.1 4.35"/>
+  <rect x="34.8" y="465" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="32" y="467.8" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="34.8" y="467.8" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="29.2" y="470.6" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="32" y="470.6" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="18" y="473.4" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="26.4" y="473.4" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="29.2" y="473.4" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="20.8" y="476.2" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="23.6" y="476.2" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="26.4" y="476.2" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <rect x="23.6" y="479" width="2.128" height="2.128" rx="0" fill="#63deb2"/>
+  <text x="47" y="480" text-anchor="start" class="bold" font-size="17.4" fill="#eef5ff" letter-spacing="-0.296">Both contracts stayed deployed.</text>
+</svg>
